@@ -1,4 +1,4 @@
-[# Exp - 6 STUDENT ONLINE EXAM REGISTRATION SYSTEM
+## Exp - 6 STUDENT ONLINE EXAM REGISTRATION SYSTEM
 
 # AIM:
 To develop the Student Online Exam Registration System using Star UML tool.
@@ -27,7 +27,7 @@ The system should support student registration, login, course selection, documen
 **STEP 6:**
 
 It must provide secure access for students, administrators, and staff while protecting student information and ensuring data security.
-# UML DIAGRAM 
+## UML DIAGRAM:
 
 ## USECASE DIAGRAM:
 
